@@ -1,3 +1,5 @@
+![First Light - A cybernetic face drawn in ASCII opens its eyes and focuses for the first time.](assets/first-light.gif)
+
 ## Kxinha
 
 Software developer focused on native Linux desktop software. I write system utilities, tray applications and desktop components for KDE Plasma and Wayland, with an emphasis on low resource usage, correct integration with the platform (D-Bus, polkit, systemd, PipeWire) and proper packaging for the major distributions.
