@@ -1,4 +1,4 @@
-![First Light - A cybernetic face drawn in ASCII opens its eyes and focuses for the first time.](assets/first-light.gif)
+![A cyberpunk android opens two red eyes behind a black visor in an animated ASCII cityscape.](assets/reboot.gif)
 
 ## Kxinha
 
