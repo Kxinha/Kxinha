@@ -1,4 +1,4 @@
-![A cyberpunk android opens two pink eyes behind a black visor in an animated ASCII cityscape.](assets/reboot.gif)
+![A cyberpunk android opens two pink eyes behind a black visor in an animated ASCII cityscape.](assets/reboot-pink.gif)
 
 ## Kxinha
 
